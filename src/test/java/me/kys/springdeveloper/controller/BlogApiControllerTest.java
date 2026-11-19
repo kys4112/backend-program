@@ -22,9 +22,11 @@ import static org.springframework.test.web.servlet.request.MockMvcRequestBuilder
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
+// 백엔드 과제(CRUD 테스트 5개 작성)
 @SpringBootTest
 @AutoConfigureMockMvc
 class BlogApiControllerTest {
+
     @Autowired
     protected MockMvc mockMvc;
 
