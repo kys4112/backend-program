@@ -24,7 +24,8 @@ public class ExampleController {
         person.setName("홍길동");
         person.setAge(24);
         person.setHobbies(List.of("운동", "독서", "영화감상", "음악감상"));
-        person.setBlogId(1L);
+        person.setBlogId(2L);
+//        2번글 보기
         model.addAttribute("person", person);
         model.addAttribute("today", LocalDate.now());
         return "example"; // 타임리프가 resources/templates/example.html을 찾아 렌더링
