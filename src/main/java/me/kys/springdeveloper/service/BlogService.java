@@ -24,8 +24,7 @@ public class BlogService {
     public Article getById(Long id) {
         return blogRepository.findById(id).get();
     }
-    public void deleteById(Long id) {
-        blogRepository.deleteById(id);
+    public void deleteById(Long id) { blogRepository.deleteById(id);
     }
 //    public Article updateArticle(Long id, ArticleUpdateRequest req) {
 //        Article article = Article.builder().title(req.getTitle()).content(req.getContent()).build();
